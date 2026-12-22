@@ -15,6 +15,9 @@ target_include_directories(ome
     PUBLIC include
 )
 
+find_package(Threads REQUIRED)
+target_link_libraries(ome PUBLIC Threads::Threads)
+
 # Main executable
 add_executable(order_matching_engine
     src/main.cpp
